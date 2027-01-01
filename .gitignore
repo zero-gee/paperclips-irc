@@ -1,0 +1,19 @@
+# Compiled binaries
+/paperclips-bot
+*.exe
+
+# Local runtime config, secrets, and persisted game state
+config.json
+sasl.pass
+*.pass
+*.key
+*.pem
+data/
+*.pclp
+*.pclp.bak
+*.pclp.tmp
+
+# Go test/profile artifacts
+*.test
+*.out
+*.prof
